@@ -10,13 +10,16 @@ Some of the features include things like:
 * Merging, Pulling and Fetching
 * A Security manager
 * File conflict resolvement
+* Support for External programs like TortoiseGit
+* Support for Credential Managers like Windows Credentials Manager
+* (Beta) Support for Git LFS
 
 To see a more comprehensive list of all the features and their descriptions check the [Features Page](https://github.com/simeonradivoev/UniGit/wiki/Features)
 
 # Limitations
 Some of the limitations of UniGit come mainly from libgit2sharp itself.
 * Pushing and Fetching only work with HTTP or HTTPS (libgit2sharp limitation)
-* Security Manager only works on windows (for now)
+* Inbuilt Security Manager only works on windows (for now)
 
 # Screenshots
 ### History Window
