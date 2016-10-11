@@ -15,7 +15,7 @@ Most settings, buttons or fields have tooltips that explain their function. Just
 To install UniGit just place all the files in your project's `Assets` folder. Once copied you can start using the plugin.
 
 # Configuration
-If you put UniGit in an empty project, or a project that is not a Git repository, a notification will be shown on every UniGit window. The notification will allow you to Initialize a git repository.
+If you put UniGit in an empty project, or a project that is not a Git repository, a notification will be shown on every UniGit window. The notification will allow you to Initialize a git repository. Note that UniGit copies a built in .gitignore file that contains all the necessary Unity3D filters. The ignore file also ignores UniGit itself
 
 *If you want to clone an existing repository, you will have to do so with an external tool. Unfortunately this plugin requires Unity and changes to project setting or other files outside unity may not be allowed.* 
 
