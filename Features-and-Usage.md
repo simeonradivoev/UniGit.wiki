@@ -22,6 +22,8 @@ Each category can be expanded by clicking on it. They can also be hidden entirel
 
 ![Git Diff Window](https://github.com/simeonradivoev/UniGit/raw/master/Assets/Editor Default Resources/UniGit/Textures/DiffScreenshot.png) 
 
+You can quickly jump to the affected object by double clicking it, or you can open more options by right clicking.
+
 ## File Difference
 ### Meta Changes
 Each change can affect a file or it's meta file. UniGit unifies changes to the file meta and show the change on the file with an icon ![](https://github.com/simeonradivoev/UniGit/raw/master/Assets/Editor%20Default%20Resources/Icons/UniGit/meta_small.png) this indicates that the meta file has changed.
