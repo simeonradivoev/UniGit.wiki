@@ -12,6 +12,8 @@ The commit history shows all the commits on a selected branch. The default selec
 
 Every commit can be reverted by clicking on it's `reset` button. The full commit message and all the changes made can be viewed by clicking the `details` button.
 
+The Details popup window shows all file changes a commit has made. Information on the type of change made is included as well as the path the each file. The path is divided by folders, and each section can be clicked and the file or folder will be selected in Unity's project browser window. The user can also right click on a file to see the difference between the previous commit or the working tree.
+
 ![Commit Details Popup](https://github.com/simeonradivoev/UniGit/raw/master/Assets/Editor%20Default%20Resources/UniGit/Textures/CommitDetailsPopup.png)
 
 All Git options like pull, pull, merge and fetch can be found in the toolbar. They open their respective wizard windows.
@@ -40,7 +42,8 @@ Differences between changed files and previous version can be show by clicking t
 Files can also be reverted to before they were changed. To do so just click the `Revert` button in the context menu for each file. This option is also available in the Project View Window.
 
 ## Committing
-Committing changes can be done by hitting the `commit` or `commit and push` buttons. Once the the changes are committed you can push them to your remote repository.
+Committing changes can be done by hitting the 'commit' button. It will prompt you to choose 'commit' or 'commit and push'. Note that if you have selected to commit trough an external program you will be taken to that program once you hit the 'commit' button and the 'commit and push' button will be grayed out.
+Once the the changes are committed you can push them to your remote repository.
 
 # Unimplemented Features
 Check the full list of planned features [here](https://github.com/simeonradivoev/UniGit/labels/Feature).<br>
