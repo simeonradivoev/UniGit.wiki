@@ -54,6 +54,7 @@ You can choose your external program and when to use it in the `Externals` tab i
 
 Programs that work with UniGit:
 * TrotoiseGit
+* Git Extensions
 
 # Credential Managers
 Many operations that connection to a remote repositories, like pulling, pushing and fetching require some form of credentials. UniGit allows for direct input of username and password each time you do an operation.
