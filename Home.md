@@ -23,10 +23,10 @@ Some of the limitations of UniGit come mainly from libgit2sharp itself.
 
 # Screenshots
 ### History Window
-![Git history window](https://github.com/simeonradivoev/UniGit/raw/master/Assets/Editor Default Resources/UniGit/Textures/HistoryScreenshot.png)
+![Git history window](https://github.com/simeonradivoev/UniGit/raw/master/Assets/Editor%20Default%20Resources/UniGit/Textures/HistoryScreenshot.png)
 ### Diff Window
-![Git Diff Window](https://github.com/simeonradivoev/UniGit/raw/master/Assets/Editor Default Resources/UniGit/Textures/DiffScreenshot.png)
+![Git Diff Window](https://github.com/simeonradivoev/UniGit/raw/master/Assets/Editor%20Default%20Resources/UniGit/Textures/DiffScreenshot.png)
 ### Project View status overlays
-![Project View Overlays](https://github.com/simeonradivoev/UniGit/raw/master/Assets/Editor Default Resources/UniGit/Textures/ProjectScreenshot.png)
+![Project View Overlays](https://github.com/simeonradivoev/UniGit/raw/master/Assets/Editor%20Default%20Resources/UniGit/Textures/ProjectScreenshot.png)
 ### Settings window
-![Settings window](https://github.com/simeonradivoev/UniGit/raw/master/Assets/Editor Default Resources/UniGit/Textures/SettingsGeneralScreenshot.png)
+![Settings window](https://github.com/simeonradivoev/UniGit/raw/master/Assets/Editor%20Default%20Resources/UniGit/Textures/SettingsGeneralScreenshot.png)
