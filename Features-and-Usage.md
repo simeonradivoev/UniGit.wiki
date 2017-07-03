@@ -3,6 +3,8 @@
 * [File Difference and Committing](#file-difference-and-committing)
  * [File Difference](#file-difference)
  * [Committing](#committing)
+* [Branches](#branshes)
+* [Stash](#stash)
 * [Unimplemented Features](#unimplemented-features)
 
 # Commit History
@@ -45,6 +47,14 @@ Files can also be reverted to before they were changed. To do so just click the 
 ## Committing
 Committing changes can be done by hitting the 'commit' button. It will prompt you to choose 'commit' or 'commit and push'. Note that if you have selected to commit trough an external program you will be taken to that program once you hit the 'commit' button and the 'commit and push' button will be grayed out.
 Once the the changes are committed you can push them to your remote repository.
+
+# Branches
+There are 2 ways of creating a branch.
+* In the settings window under the branches tab there is a 'Create Branch' button. Using that button, a branch can be created from the current active commit.
+* If a specific commit is wanted as a starting point, the 'Git History' windows can be used by hitting the options button on a commit and choosing the 'Branch Out' option. You will then be take to the options window for creating a new branch.
+
+# Stash
+Stashes can be made or accessed from the Git History Window, by hitting the 'Stash' button in the main toolbar.
 
 # Unimplemented Features
 Check the full list of planned features [here](https://github.com/simeonradivoev/UniGit/labels/Feature).<br>
