@@ -1,4 +1,4 @@
-The commit history shows all the commits on a selected branch. The default selected branch once a repository is created is the 'master' branch. The shown branch can be selected form the dropdown button at the top right corner.
+The commit history shows all the commits on a selected branch. The default selected branch once a repository is created is the `master` branch. The shown branch can be selected form the dropdown button at the top right corner.
 ![Git history window](https://github.com/simeonradivoev/UniGit/raw/master/Images/HistoryScreenshot.png)
 
 Every commit can be reverted by clicking on it's `reset` button. The full commit message and all the changes made can be viewed by clicking the `details` button.
