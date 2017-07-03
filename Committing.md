@@ -1,0 +1,2 @@
+Committing changes can be done by hitting the 'commit' button. It will prompt you to choose 'commit' or 'commit and push'. Note that if you have selected to commit trough an external program you will be taken to that program once you hit the 'commit' button and the 'commit and push' button will be grayed out.
+Once the the changes are committed you can push them to your remote repository.
