@@ -1,0 +1,1 @@
+Stashes can be made or accessed from the Git History Window, by hitting the 'Stash' button in the main toolbar.
