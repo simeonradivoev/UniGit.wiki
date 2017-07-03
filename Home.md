@@ -8,6 +8,9 @@ Some of the features include things like:
 * Project View overlays, with status icons
 * Remote, Branch and Git settings
 * Merging, Pulling and Fetching
+* Blaming
+* Stashing
+* Branches
 * A Security manager
 * File conflict resolvement
 * Support for External programs like TortoiseGit
@@ -30,3 +33,5 @@ Some of the limitations of UniGit come mainly from libgit2sharp itself.
 ![Project View Overlays](https://github.com/simeonradivoev/UniGit/raw/master/Assets/Editor%20Default%20Resources/UniGit/Textures/ProjectScreenshot.png)
 ### Settings window
 ![Settings window](https://github.com/simeonradivoev/UniGit/raw/master/Assets/Editor%20Default%20Resources/UniGit/Textures/SettingsGeneralScreenshot.png)
+### Blame Window
+![Blame Window](https://github.com/simeonradivoev/UniGit/raw/master/Assets/Editor%20Default%20Resources/UniGit/Textures/GitBlame.png)
