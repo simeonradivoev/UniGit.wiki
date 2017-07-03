@@ -1,1 +1,2 @@
-[Blame](https://github.com/simeonradivoev/UniGit/wiki/Blame)
+Features and Usage:
+* [Blame](https://github.com/simeonradivoev/UniGit/wiki/Blame)
