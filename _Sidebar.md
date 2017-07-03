@@ -1,2 +1,6 @@
 Features and Usage:
-* [Blame](https://github.com/simeonradivoev/UniGit/wiki/Blame)
+* [Commit History](https://github.com/simeonradivoev/UniGit/wiki/Commit-History)
+* [File Difference](https://github.com/simeonradivoev/UniGit/wiki/File-Difference)
+* [Committing](https://github.com/simeonradivoev/UniGit/wiki/Committing)
+* [Branches](https://github.com/simeonradivoev/UniGit/wiki/Branches)
+* [Stash](https://github.com/simeonradivoev/UniGit/wiki/Stash)
