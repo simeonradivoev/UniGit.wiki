@@ -16,3 +16,9 @@ Differences between changed files and previous version can be show by clicking t
 
 ## Reverting
 Files can also be reverted to before they were changed. To do so just click the `Revert` button in the context menu for each file. This option is also available in the Project View Window.
+
+# Custom Context Menu
+UniGit provides a user friendly custom context menu with icons.
+![Custom Context Menu](https://github.com/simeonradivoev/UniGit/raw/master/Images/custom_menu_with_icons.png)
+
+That menu can be toggled by the `Use Simple Context Menu` option in the settings window.
