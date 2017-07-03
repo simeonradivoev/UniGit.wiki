@@ -3,8 +3,8 @@ All changes to files can be seen in detail in the `Git Diff` window. The Diff wi
 Each category can be expanded by clicking on it. They can also be hidden entirely by adjusting the filter option in the toolbar.
 
 ## Meta Changes
-Each change can affect a file or it's meta file. UniGit unifies changes to the file meta and show the change on the file with an icon ![](https://github.com/simeonradivoev/UniGit/raw/master/Assets/Editor%20Default%20Resources/Icons/UniGit/meta_small.png) this indicates that the meta file has changed.
-If an asset and it's meta were both changed, then the asset icon ![](https://github.com/simeonradivoev/UniGit/blob/master/Assets/Editor%20Default%20Resources/Icons/UniGit/object_small.png?raw=true) will appear alongside the meta icon.
+Each change can affect a file or it's meta file. UniGit unifies changes to the file meta and show the change on the file with an icon ![](https://github.com/simeonradivoev/UniGit/raw/master/UniGitResourcesVs/Resources/meta_small.png) this indicates that the meta file has changed.
+If an asset and it's meta were both changed, then the asset icon ![](https://github.com/simeonradivoev/UniGit/blob/master/UniGitResourcesVs/Resources/object_small.png?raw=true) will appear alongside the meta icon.
 
 ## Stage/Unstage
 Each change has 2 distinct types of change. Changes made that are either staged or unstaged. This means that when you commit changes, only files that are "staged" will be committed. UniGit indicates such files with the tick as shown above.
