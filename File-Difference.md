@@ -1,0 +1,14 @@
+## Meta Changes
+Each change can affect a file or it's meta file. UniGit unifies changes to the file meta and show the change on the file with an icon ![](https://github.com/simeonradivoev/UniGit/raw/master/Assets/Editor%20Default%20Resources/Icons/UniGit/meta_small.png) this indicates that the meta file has changed.
+If an asset and it's meta were both changed, then the asset icon ![](https://github.com/simeonradivoev/UniGit/blob/master/Assets/Editor%20Default%20Resources/Icons/UniGit/object_small.png?raw=true) will appear alongside the meta icon.
+
+## Stage/Unstage
+Each change has 2 distinct types of change. Changes made that are either staged or unstaged. This means that when you commit changes, only files that are "staged" will be committed. UniGit indicates such files with the tick as shown above.
+
+To "stage" or "unstage" files you can right click on a file and do so. This menu is also available in the Project View Window.
+
+## Differences/Changes
+Differences between changed files and previous version can be show by clicking the `Difference` and `Difference with previous version` button in the context menu of each file. These options are also available in the Project View Window. 
+
+## Reverting
+Files can also be reverted to before they were changed. To do so just click the `Revert` button in the context menu for each file. This option is also available in the Project View Window.
