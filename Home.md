@@ -17,7 +17,7 @@ Some of the features include things like:
 * Support for Credential Managers like Windows Credentials Manager
 * (Beta) Support for Git LFS
 
-To see a more comprehensive list of all the features and their descriptions check the [Features Page](https://github.com/simeonradivoev/UniGit/wiki/Features)
+To see a more comprehensive list of all the features and their descriptions check the [Features Page](https://github.com/simeonradivoev/UniGit/wiki/Features-and-Usage)
 
 # Limitations
 Some of the limitations of UniGit come mainly from libgit2sharp itself.
