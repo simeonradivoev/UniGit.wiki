@@ -19,6 +19,12 @@ Files can also be reverted to before they were changed. To do so just click the 
 
 # Custom Context Menu
 UniGit provides a user friendly custom context menu with icons.
+
 ![Custom Context Menu](https://github.com/simeonradivoev/UniGit/raw/master/Images/custom_menu_with_icons.png)
 
 That menu can be toggled by the `Use Simple Context Menu` option in the settings window.
+
+# In-Editor Diff Inspector
+UniGit provides an In-Editor Diff Inspector for viewing differences between files.
+
+![Diff Inspector](https://github.com/simeonradivoev/UniGit/raw/master/Images/DiffInspector.png)
