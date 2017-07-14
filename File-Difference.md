@@ -11,6 +11,14 @@ Each change has 2 distinct types of change. Changes made that are either staged 
 
 To "stage" or "unstage" files you can right click on a file and do so. This menu is also available in the Project View Window.
 
+### Unstaged Changes
+
+If don't use `Auto Stage`, when a file has been staged to index, and changes have been made after, these changes must be staged again. UniGit can handle that automatically using Unity's Asset Database and its callbacks when `Auto Stage` is turned on. Sometimes even UniGit can miss a change even if `Auto Stage` is turned on. 
+
+When a file has changes made after it has been staged, a warning indicator will appear next to the file, as seen below. Clicking the icon will stage any unstaged changes.
+
+![Unstaged Changes warning indicator](https://github.com/simeonradivoev/UniGit/raw/master/Images/unstaged_changes_warrning.png)
+
 ## Differences/Changes
 Differences between changed files and previous version can be show by clicking the `Difference` and `Difference with previous version` button in the context menu of each file. These options are also available in the Project View Window. 
 
