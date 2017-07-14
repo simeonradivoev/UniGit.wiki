@@ -1,6 +1,8 @@
 # File Difference and Committing
 All changes to files can be seen in detail in the `Git Diff` window. The Diff window separates files into change type categories like added, modified, staged, removed and so on.<br>
-Each category can be expanded by clicking on it. They can also be hidden entirely by adjusting the filter option in the toolbar.
+Each category can be expanded by clicking on it. They can also be hidden entirely by adjusting the filter option in the toolbar. 
+
+See more info about [committing](https://github.com/simeonradivoev/UniGit/wiki/Committing).
 
 ## Meta Changes
 Each change can affect a file or it's meta file. UniGit unifies changes to the file meta and show the change on the file with an icon ![](https://github.com/simeonradivoev/UniGit/raw/master/UniGitResourcesVs/Resources/meta_small.png) this indicates that the meta file has changed.
