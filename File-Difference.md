@@ -38,3 +38,5 @@ That menu can be toggled by the `Use Simple Context Menu` option in the settings
 UniGit provides an In-Editor Diff Inspector for viewing differences between files.
 
 ![Diff Inspector](https://github.com/simeonradivoev/UniGit/raw/master/Images/DiffInspector.png)
+
+You can open a line in an Editor by right clicking on in and selecting `Open Line In Editor`
