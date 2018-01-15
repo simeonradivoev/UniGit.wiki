@@ -37,16 +37,30 @@ It is important to not include the `Git-Credentials.asset` file to your reposito
 If you don't want you use the credentials manager you can always type your password manually when you push or fetch changes.
 
 # Git Settings
-Git has a lot of settings. Documentation no all Git settings can be found [**here**](https://git-scm.com/docs/git-config).  UniGit includes some of the basic settings, like:
+Git has a lot of settings. Documentation for all Git settings can be found [**here**](https://git-scm.com/docs/git-config).  UniGit includes some of the basic settings, like:
 * `User.Name` The Name of the user
 * `User.Email` The email of the user
-
 
 You can find these settings in the `General` tab in the settings window. You can also manually edit the local config file  *.git/config*.
 
 # UniGit Settings
 * `AutoStage` this options allows for automatic staging of changed files. Staging the changes ready for committing.
 * `AutoFetch` allows for automatic fetching of changes from remote repository. This will notify you of any changes made to the remote repository. Note that if the changes are quite big, the fetching process might take some time, as fetching download all changes but does not merge them.
+* `Show Empty Folders` should empty folders and their .meta files be shown in the Diff Window
+* `Project Status Overlay Depth` This option governs the depth at which folders show changes in them if they are not expanded in the project browser. The default depth is 2, that means a folder will show changes up to 2 folders deep.
+* 'Use Threading' places where multithreading should be used
+   * `Stage` multithreading when staging changes to working tree
+   * `Unstage` multithreading when unstaging changes from working tree
+   * `Status` multithreading when retrieving the status of files from Git and caching it
+   * `StatusListGui` multithreading when constructing the list of changes in the Diff Window
+   * `CommitListGui` multithreading when retrieving the commit history from Git in the Diff History Window
+* `Use Gavatar` should avatars be downloaded from Gavatar using the git email of the commiter
+* `Detect Renames` will allow git to try and detect renames of files and show them. Note that rename detection is far from 100% accurate as it is name based.
+* `Use Simple Context Menus` controls if the context menu for the Diff Window will be the custom one with icons and animations or the default unity one
+* `Lazy Update Mode` Without lazy mode, git status is updated on each assembly reload. That means each time scripts are re-compiled and when leaving or entering play mode
+* `Track System Files` will allow Unity to detect changes for files that are outside the **Assets** folder.
+* `Use Unity's Console` will disable the UniGit log window and will output any notifications, errors and warnings into Unity's console
+* `Create Missing Meta Folders` Create Missing Folders for .meta files. If a .meta file is commited for an empty folder, once the change is pulled then Unity will delete the .meta file and the folder will not be created. This option creates the folder so that Unity doesn't destroy the .meta files.
 
 # External Programs
 UniGit provides the use for External Programs for tasks like pushing,pulling,fetching,merging,committing and others.
