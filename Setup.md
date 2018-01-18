@@ -55,7 +55,7 @@ You can find these settings in the `General` tab in the settings window. You can
    * `StatusListGui` multithreading when constructing the list of changes in the Diff Window
    * `CommitListGui` multithreading when retrieving the commit history from Git in the Diff History Window
 * `Use Gavatar` should avatars be downloaded from Gavatar using the git email of the commiter
-* `Detect Renames` will allow git to try and detect renames of files and show them. Note that rename detection is far from 100% accurate as it is name based.
+* `Detect Renames` will allow the detection of renames and moving of files in preview. Note that detect renames don't work with lazy update mode properly in preview, altho git will still detect renames internally. 
 * `Use Simple Context Menus` controls if the context menu for the Diff Window will be the custom one with icons and animations or the default unity one
 * `Lazy Update Mode` Without lazy mode, git status is updated on each assembly reload. That means each time scripts are re-compiled and when leaving or entering play mode
 * `Track System Files` will allow Unity to detect changes for files that are outside the **Assets** folder.
