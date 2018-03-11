@@ -15,9 +15,11 @@ To "stage" or "unstage" files you can right click on a file and do so. This menu
 
 ### Unstaged Changes
 
-If don't use `Auto Stage`, when a file has been staged to index, and changes have been made after, these changes must be staged again. UniGit can handle that automatically using Unity's Asset Database and its callbacks when `Auto Stage` is turned on. Sometimes even UniGit can miss a change even if `Auto Stage` is turned on. 
+If don't use `Auto Stage`, when a file has been staged to index and changes have been made after, these changes must be staged again. UniGit can handle that automatically using Unity's Asset Database and its callbacks when `Auto Stage` is turned on. Sometimes even UniGit can miss a change even if `Auto Stage` is turned on. 
 
 When a file has changes made after it has been staged, a warning indicator will appear next to the file, as seen below. Clicking the icon will stage any unstaged changes.
+
+Unstaged changes are also prioritized when sorting by default. This can be changed in the Sort options using `Prioritize Unstaged Changes` in the Git Diff Window
 
 ![Unstaged Changes warning indicator](https://github.com/simeonradivoev/UniGit/raw/master/Images/unstaged_changes_warrning.png)
 
