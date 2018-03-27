@@ -4,3 +4,4 @@ Features and Usage:
 * [Committing](https://github.com/simeonradivoev/UniGit/wiki/Committing)
 * [Branches](https://github.com/simeonradivoev/UniGit/wiki/Branches)
 * [Stash](https://github.com/simeonradivoev/UniGit/wiki/Stash)
+* [Security](https://github.com/simeonradivoev/UniGit/wiki/Security)
