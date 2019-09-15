@@ -1,8 +1,8 @@
 Committing changes can be done by hitting the `commit` button. It will prompt you to choose `commit` or `commit and push`. Note that if you have selected to commit trough an external program you will be taken to that program once you hit the `commit` button and the `commit and push` button will be grayed out.
-Once the the changes are committed you can push them to your remote repository.
+Once the changes are committed you can push them to your remote repository.
 
 ## Commit Message
-UniGit allows for multiple commit message settings. You can either type the message in unity, or if you are like me and want more control and especially spellchecking you can use a file as your commit message. The option to chose what type of commit message to use is located in the `Commit` menu from the `Git Diff` windows in `Commit/Commit Message/Read From File`.
+UniGit allows for multiple commit message settings. You can either type the message in unity or if you are like me and want more control and especially spellchecking you can use a file as your commit message. The option to chose what type of commit message to use is located in the `Commit` menu from the `Git Diff` windows in `Commit/Commit Message/Read From File`.
 
 Note that commit amending works for both unity and file commit messages.
 
