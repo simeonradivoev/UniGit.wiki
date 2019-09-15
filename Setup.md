@@ -14,7 +14,11 @@ Most settings, buttons or fields have tooltips that explain their function. Just
 # Configuration
 If you put UniGit in an empty project, or a project that is not a Git repository, a notification will be shown on every UniGit window. The notification will allow you to Initialize a git repository or choose one that is not part of the root project. Note that UniGit copies a built-in .gitignore file that contains all the necessary Unity3D filters. The ignore file also ignores UniGit itself
 
+![Initialization Window](https://i.imgur.com/lzmBTfV.png)
+
 To choose a repository that is a subdirectory of the project just click the `Find` button when the initialization popup is displayed on each window or go into `Git Settings` in the `General` tab under the `Git Settings` category and hit the `Select Main Repository Path` button. That will prompt you to select a folder that will be the main git repository.
+
+![Select Main Repository Path](https://i.imgur.com/dzr2Dvx.png)
 
 *If you want to clone an existing repository, you will have to do so with an external tool. Unfortunately, this plugin requires Unity and changes to project setting or other files outside unity may not be allowed.* 
 
