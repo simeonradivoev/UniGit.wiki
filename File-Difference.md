@@ -5,13 +5,13 @@ Each category can be expanded by clicking on it. They can also be hidden entirel
 See more info about [committing](https://github.com/simeonradivoev/UniGit/wiki/Committing).
 
 ## Meta Changes
-Each change can affect a file or it's meta file. UniGit unifies changes to the file meta and show the change on the file with an icon ![](https://github.com/simeonradivoev/UniGit/raw/master/UniGitResourcesVs/Resources/meta_small.png) this indicates that the meta file has changed.
-If an asset and it's meta were both changed, then the asset icon ![](https://github.com/simeonradivoev/UniGit/blob/master/UniGitResourcesVs/Resources/object_small.png?raw=true) will appear alongside the meta icon.
+Each change can affect a file or it's metafile. UniGit unifies changes to the file meta and shows the change on the file with an icon![](https://github.com/simeonradivoev/UniGit/blob/master/Editor/Icons/meta_small.png?raw=true) this indicates that the metafile has changed.
+If an asset and it's meta were both changed, then the asset icon![](https://github.com/simeonradivoev/UniGit/blob/master/Editor/Icons/object_small.png?raw=true) will appear alongside the meta icon.
 
 ## Stage/Unstage
 Each change has 2 distinct types of change. Changes made that are either staged or unstaged. This means that when you commit changes, only files that are "staged" will be committed. UniGit indicates such files with the tick as shown above.
 
-To "stage" or "unstage" files you can right click on a file and do so. This menu is also available in the Project View Window.
+To "stage" or "unstage" files you can right-click on a file and do so. This menu is also available in the Project View window.
 
 ### Unstaged Changes
 
@@ -21,24 +21,24 @@ When a file has changes made after it has been staged, a warning indicator will 
 
 Unstaged changes are also prioritized when sorting by default. This can be changed in the Sort options using `Prioritize Unstaged Changes` in the Git Diff Window
 
-![Unstaged Changes warning indicator](https://github.com/simeonradivoev/UniGit/raw/master/Images/unstaged_changes_warrning.png)
+![Unstaged Changes warning indicator](https://i.imgur.com/lmeKVG2.png)
 
 ## Differences/Changes
-Differences between changed files and previous version can be show by clicking the `Difference` and `Difference with previous version` button in the context menu of each file. These options are also available in the Project View Window. 
+Differences between changed files and the previous version can be shown by clicking the `Difference` and `Difference with previous version` button in the context menu of each file. These options are also available in the Project View window. 
 
 ## Reverting
-Files can also be reverted to before they were changed. To do so just click the `Revert` button in the context menu for each file. This option is also available in the Project View Window.
+Files can also be reverted to before they were changed. To do so just click the `Revert` button in the context menu for each file. This option is also available in the Project View window.
 
 # Custom Context Menu
-UniGit provides a user friendly custom context menu with icons.
+UniGit provides a user-friendly custom context menu with icons.
 
-![Custom Context Menu](https://github.com/simeonradivoev/UniGit/raw/master/Images/custom_menu_with_icons.png)
+![Custom Context Menu](https://i.imgur.com/dQ5mbAK.png)
 
 That menu can be toggled by the `Use Simple Context Menu` option in the settings window.
 
 # In-Editor Diff Inspector
 UniGit provides an In-Editor Diff Inspector for viewing differences between files.
 
-![Diff Inspector](https://github.com/simeonradivoev/UniGit/raw/master/Images/DiffInspector.png)
+![Diff Inspector](https://i.imgur.com/xHO8AJD.png)
 
-You can open a line in an Editor by right clicking on in and selecting `Open Line In Editor`
+You can open a line in an Editor by right-clicking on in and selecting `Open Line In Editor`
