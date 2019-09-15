@@ -17,6 +17,8 @@ Some of the features include things like:
 * Support for Credential Managers like Windows Credentials Manager
 * (Beta) Support for Git LFS
 * Sub Module Switching and updating
+* Non Root Project Repositories
+* Animated UI
 
 To see a more comprehensive list of all the features and their descriptions check the [Features Page](https://github.com/simeonradivoev/UniGit/wiki/Features-and-Usage)
 
@@ -27,14 +29,18 @@ Some of the limitations of UniGit come mainly from libgit2sharp itself.
 
 # Screenshots
 ### History Window
-![Git history window](https://github.com/simeonradivoev/UniGit/raw/master/Images/HistoryScreenshot.png)
+![Git history window](https://i.imgur.com/ciX4Vdo.png)
 ### Diff Window
-![Git Diff Window](https://github.com/simeonradivoev/UniGit/raw/master/Images/DiffScreenshot.png)
+![Git Diff Window](https://i.imgur.com/EUWwd3L.png)
 ### Project View status overlays
-![Project View Overlays](https://github.com/simeonradivoev/UniGit/raw/master/Images/ProjectScreenshot.png)
+![Project View Overlays](https://i.imgur.com/5YMjxjG.png)
 ### Settings window
-![Settings window](https://github.com/simeonradivoev/UniGit/raw/master/Images/SettingsGeneralScreenshot.png)
+![Settings window]https://i.imgur.com/OcDCyEK.png)
+### Diff Inspector
+![Diff Inspector](https://i.imgur.com/xHO8AJD.png)
+### Git Log
+![Git Log Window](https://i.imgur.com/sUUBBel.png)
 ### Blame Window
-![Blame Window](https://github.com/simeonradivoev/UniGit/raw/master/Images/GitBlame.png)
+![Blame Window](https://i.imgur.com/33dmPAG.png)
 ### Sub Modules
-![Sub Modules](https://github.com/simeonradivoev/UniGit/raw/master/Images/SubModuleProjectWindow.png)
+![Sub Modules](https://i.imgur.com/tHSxZI8.png)
